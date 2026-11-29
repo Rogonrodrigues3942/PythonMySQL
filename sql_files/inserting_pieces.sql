@@ -1,3 +1,4 @@
+-- ^ class #26 insert into <nome_tabela>
 use produtos;
 
 insert into pecas(nome,estoque)
