@@ -295,19 +295,23 @@ DCL & DQL: buscar o conceitos destas languages.
 03/12/2026 - Aula 28: Update.
 
 ASSISTIDA: 03/12/2026
-EXERCÍCIO: XX/0X/2026
-REVISADA: XX/0X/2026
+EXERCÍCIO: 04/12/2026
+REVISADA: 04/12/2026
 
 Notas:
 
 Rever a aula, fazer o exercício junto.
+- Acionando o database produtos através do comando: "USE";
+- Aprendida a utilização dos comandos: "ALTER TABLE" e "ADD COLUMN";
+- Aprendido que após a inserção da nova coluna, deve-se definir o tipo e demais características;
+- Aprendedio a renderizar a estrutura da tabela com o comandos "DESCRIBE" e "DESC". 
 
 
 03/12/2026 - Aula 29: Atualizando o INSERT INTO. 
 
 ASSISTIDA: 03/12/2026
 EXERCÍCIO: XX/0X/2026
-REVISADA: XX/0X/2026
+REVISADA: XX/12/2026
 
 Notas:
 
@@ -321,6 +325,8 @@ EXERCÍCIO: XX/0X/2026
 REVISADA: XX/0X/2026
 
 Notas:
+
+Rever a aula, fazer o exercício junto.
 
 
 XX/0X/2026 - Aula 31: Select com a cláusula WHERE. 
