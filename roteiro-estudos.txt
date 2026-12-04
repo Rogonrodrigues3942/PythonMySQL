@@ -280,36 +280,43 @@ REVISADA: XX/0X/2026
 Notas:
 
 
-XX/0X/2026 - Aula 27: DDL e DML.
+03/12/2026 - Aula 27: DDL e DML.
 
-ASSISTIDA: XX/0X/2026
+ASSISTIDA: 03/12/2026
+EXERCÍCIO: XX/0X/2026
+REVISADA: XX/0X/2026
+
+Notas: Aula conceitual, superficial
+
+DDL: Data Definition language;
+DML: Data Manipulation language.
+DCL & DQL: buscar o conceitos destas languages.
+
+03/12/2026 - Aula 28: Update.
+
+ASSISTIDA: 03/12/2026
 EXERCÍCIO: XX/0X/2026
 REVISADA: XX/0X/2026
 
 Notas:
 
+Rever a aula, fazer o exercício junto.
 
-XX/0X/2026 - Aula 28: Update.
 
-ASSISTIDA: XX/0X/2026
+03/12/2026 - Aula 29: Atualizando o INSERT INTO. 
+
+ASSISTIDA: 03/12/2026
 EXERCÍCIO: XX/0X/2026
 REVISADA: XX/0X/2026
 
 Notas:
 
-
-XX/0X/2026 - Aula 29: Atualizando o INSERT INTO. 
-
-ASSISTIDA: XX/0X/2026
-EXERCÍCIO: XX/0X/2026
-REVISADA: XX/0X/2026
-
-Notas:
+Rever a aula, fazer o exercício junto.
 
 
-XX/0X/2026 - Aula 30: Atualizando dados com update.
+04/12/2026 - Aula 30: Atualizando dados com update.
 
-ASSISTIDA: XX/0X/2026
+ASSISTIDA: 04/12/2026
 EXERCÍCIO: XX/0X/2026
 REVISADA: XX/0X/2026
 
