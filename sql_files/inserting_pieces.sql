@@ -12,5 +12,4 @@ insert into pecas (nome, estoque)
 values('HD', 300),
 	('RAM',300);
 
-select *
-from pecas
+select * from pecas
