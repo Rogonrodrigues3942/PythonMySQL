@@ -311,7 +311,7 @@ Rever a aula, fazer o exercício junto.
 
 ASSISTIDA: 03/12/2026
 EXERCÍCIO: XX/0X/2026
-REVISADA: XX/12/2026
+REVISADA: 05/12/2026
 
 Notas:
 
