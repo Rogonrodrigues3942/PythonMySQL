@@ -310,12 +310,13 @@ Rever a aula, fazer o exercício junto.
 03/12/2026 - Aula 29: Atualizando o INSERT INTO. 
 
 ASSISTIDA: 03/12/2026
-EXERCÍCIO: XX/0X/2026
+EXERCÍCIO: 05/12/2026
 REVISADA: 05/12/2026
 
 Notas:
 
 Rever a aula, fazer o exercício junto.
+- Utilizado a claúsula "INSERT INTO" adicionado novo item a tabela pecas.
 
 
 04/12/2026 - Aula 30: Atualizando dados com update.
