@@ -322,12 +322,14 @@ Rever a aula, fazer o exercício junto.
 04/12/2026 - Aula 30: Atualizando dados com update.
 
 ASSISTIDA: 04/12/2026
-EXERCÍCIO: XX/0X/2026
-REVISADA: XX/0X/2026
+EXERCÍCIO: 06/12/2026
+REVISADA: 06/12/2026
 
 Notas:
 
 Rever a aula, fazer o exercício junto.
+- "UPDATE" and "WHERE";
+- "SET" to use to set column "saida";
 
 
 XX/0X/2026 - Aula 31: Select com a cláusula WHERE. 
