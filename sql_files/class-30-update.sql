@@ -8,7 +8,7 @@ update pecas
 set saida = 10
 where id = 5;
 
--- ^Manioulate #2 Caso Sata item
+-- ^Manipulate #2 Caso Sata item
 update pecas
 set saida = 80
 where id = 6;
