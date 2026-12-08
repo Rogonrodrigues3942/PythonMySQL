@@ -1,4 +1,4 @@
--- *Class 31 - Use delete clause
+-- *Class 32 - Use delete clause
 use produtos;
 desc pecas;
 select * from pecas;
