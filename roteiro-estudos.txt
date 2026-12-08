@@ -332,10 +332,10 @@ Rever a aula, fazer o exercício junto.
 - "SET" to use to set column "saida";
 
 
-XX/0X/2026 - Aula 31: Select com a cláusula WHERE. 
+08/12/2026 - Aula 31: Select com a cláusula WHERE. 
 
-ASSISTIDA: XX/0X/2026
-EXERCÍCIO: XX/0X/2026
+ASSISTIDA: 08/12/2026
+EXERCÍCIO: 08/12/2026
 REVISADA: XX/0X/2026
 
 Notas:
