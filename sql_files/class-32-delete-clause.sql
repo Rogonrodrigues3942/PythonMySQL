@@ -3,7 +3,7 @@ use produtos;
 desc pecas;
 select * from pecas;
 
--- ^Applying delete clause
+-- ^Applying delete clause, choose table
 delete from pecas where id = 9;
 delete from pecas where id = 8;
 delete from pecas where id = 7;
