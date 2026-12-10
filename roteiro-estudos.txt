@@ -370,14 +370,16 @@ Notas:
 
 Seção 04: Projeto Final - Desenvolvendo Softwaew com Pythoin e MySQLna Prática
 
-XX/0X/2026 - Aula 34: Sobre o projeto final.
+10/12/2026 - Aula 34: Sobre o projeto final.
 
-ASSISTIDA: XX/0X/2026
+ASSISTIDA: 10/12/2026
 EXERCÍCIO: XX/0X/2026
 REVISADA: XX/0X/2026
 
 Notas:
 
+- Apresentação da seção 4;
+- Mencionou a importância da integração dos conhecimentos das seções anteriores;
 
 XX/0X/2026 - Aula 35: Objetivo do software.
 
