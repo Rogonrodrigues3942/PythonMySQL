@@ -395,11 +395,11 @@ Etapas do projeto:
 - Resumindo: faremos CI/CD, UI e CRUD;
 
 
-13/12/2026 - Aula 36: Interface gráfica - formulário.
+16/12/2026 - Aula 36: Interface gráfica - formulário.
 
 ASSISTIDA: 13/12/2026
 EXERCÍCIO: XX/0X/2026
-REVISADA: XX/0X/2026
+REVISADA: 16/12/2026
 
 Notas:
 
