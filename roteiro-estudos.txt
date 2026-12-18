@@ -415,7 +415,7 @@ REVISADA: XX/0X/2026
 
 Notas:
 
-- Criada tela para lista produtos no projeto.
+- Criada tela para listar os produtos no projeto.
 
 
 XX/0X/2026 - Aula 38: Interface gráfica - editar
