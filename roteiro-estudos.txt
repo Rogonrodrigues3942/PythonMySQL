@@ -407,13 +407,15 @@ Notas:
 - Prócima atividade criar a tela;
 
 
-XX/0X/2026 - Aula 37: Interface gráfica - relatório.
+18/12/2026 - Aula 37: Interface gráfica - relatório.
 
-ASSISTIDA: XX/0X/2026
-EXERCÍCIO: XX/0X/2026
+ASSISTIDA: 18/12/2026
+EXERCÍCIO: 18/12/2026
 REVISADA: XX/0X/2026
 
 Notas:
+
+- Criada tela para lista produtos no projeto.
 
 
 XX/0X/2026 - Aula 38: Interface gráfica - editar
