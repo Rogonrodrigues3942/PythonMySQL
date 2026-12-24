@@ -10,11 +10,20 @@
     <height>773</height>
    </rect>
   </property>
+  <property name="font">
+   <font>
+    <weight>75</weight>
+    <bold>true</bold>
+   </font>
+  </property>
   <property name="focusPolicy">
    <enum>Qt::StrongFocus</enum>
   </property>
   <property name="windowTitle">
    <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color:rgb(0, 170, 0)</string>
   </property>
   <property name="documentMode">
    <bool>false</bool>
@@ -36,7 +45,12 @@
      <font>
       <family>Arial</family>
       <pointsize>28</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
      </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color:rgb(0, 0, 255)</string>
     </property>
     <property name="text">
      <string>Python Integrando com MySQL</string>
@@ -55,7 +69,12 @@
      <font>
       <family>Arial</family>
       <pointsize>14</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
      </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color:rgb(0, 0, 255)</string>
     </property>
     <property name="text">
      <string>Praticando desenvolvimento UI/UX</string>
@@ -79,6 +98,9 @@
       <pointsize>20</pointsize>
      </font>
     </property>
+    <property name="styleSheet">
+     <string notr="true">color:rgb(0, 0, 255)</string>
+    </property>
     <property name="text">
      <string>Produto</string>
     </property>
@@ -98,6 +120,9 @@
       <pointsize>20</pointsize>
      </font>
     </property>
+    <property name="styleSheet">
+     <string notr="true">color:rgb(0, 0, 255)</string>
+    </property>
     <property name="text">
      <string>Preço</string>
     </property>
@@ -116,6 +141,9 @@
       <family>Arial</family>
       <pointsize>20</pointsize>
      </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color:rgb(0, 0, 255)</string>
     </property>
     <property name="text">
      <string>Estoque</string>
@@ -145,6 +173,9 @@
     <property name="focusPolicy">
      <enum>Qt::ClickFocus</enum>
     </property>
+    <property name="styleSheet">
+     <string notr="true">background-color:rgb(255, 255, 255)</string>
+    </property>
    </widget>
    <widget class="QLineEdit" name="txtPrice">
     <property name="geometry">
@@ -161,6 +192,9 @@
       <pointsize>20</pointsize>
      </font>
     </property>
+    <property name="styleSheet">
+     <string notr="true">background-color:rgb(255, 255, 255)</string>
+    </property>
    </widget>
    <widget class="QLineEdit" name="txtQuantity">
     <property name="geometry">
@@ -176,6 +210,9 @@
       <family>Arial</family>
       <pointsize>20</pointsize>
      </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color:rgb(255, 255, 255)</string>
     </property>
    </widget>
    <widget class="QPushButton" name="btnRegister">
