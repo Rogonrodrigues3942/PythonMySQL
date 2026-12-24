@@ -429,14 +429,15 @@ Notas:
 - Criada a tela para manipular dados no banco de dados.
 
 
-XX/0X/2026 - Aula 39: Interface gráfica - botões.
+22/12/2026 - Aula 39: Interface gráfica - botões.
 
-ASSISTIDA: XX/0X/2026
-EXERCÍCIO: XX/0X/2026
+ASSISTIDA: 22/12/2026
+EXERCÍCIO: 22/12/2026
 REVISADA: XX/0X/2026
 
 Notas:
 
+- Criados botões nas telas: "form.ui", "list.ui" e "edit.ui"
 
 XX/0X/2026 - Aula 40: Cores na interface.
 
