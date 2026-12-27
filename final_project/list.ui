@@ -129,6 +129,9 @@
       <bold>true</bold>
      </font>
     </property>
+    <property name="styleSheet">
+     <string notr="true">background-color:rgb(255, 255, 0)</string>
+    </property>
     <property name="text">
      <string>Alterar Registro</string>
     </property>
@@ -148,6 +151,9 @@
       <weight>75</weight>
       <bold>true</bold>
      </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color:rgb(255, 255, 0)</string>
     </property>
     <property name="text">
      <string>Apagar Registro</string>

@@ -448,14 +448,15 @@ REVISADA: XX/0X/2026
 Notas:
 
 
-XX/0X/2026 - Aula 41: Nomeando botões.
+27/12/2026 - Aula 41: Nomeando botões.
 
-ASSISTIDA: XX/0X/2026
+ASSISTIDA: 27/12/2026
 EXERCÍCIO: XX/0X/2026
 REVISADA: XX/0X/2026
 
 Notas:
 
+- Os boto+ões já hivam sido nomeados em aulas anteriores.
 
 XX/0X/2026 - Aula 42: Exibindo a tela de formulário em Python.
 
