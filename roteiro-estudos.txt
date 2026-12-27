@@ -467,9 +467,9 @@ REVISADA: XX/0X/2026
 Notas:
 
 
-XX/0X/2026 - Aula 43: Criandobase de dados.
+27/12/2026 - Aula 43: Criandobase de dados.
 
-ASSISTIDA: XX/0X/2026
+ASSISTIDA: 27/12/2026
 EXERCÍCIO: XX/0X/2026
 REVISADA: XX/0X/2026
 
