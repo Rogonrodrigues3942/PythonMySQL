@@ -467,22 +467,27 @@ REVISADA: XX/0X/2026
 Notas:
 
 
-27/12/2026 - Aula 43: Criandobase de dados.
+27/12/2026 - Aula 43: Criando base de dados.
 
-ASSISTIDA: 27/12/2026
+ASSISTIDA: 27/12/2026 e 28/12/2026
+EXERCÍCIO: 28/12/2026
+REVISADA: XX/0X/2026
+
+Notas:
+
+- Criado banco de dados para o exercício de conexão Python com MySQL.
+
+
+28/12/2026 - Aula 44: Conectando banco de dados SQL no Python.
+
+ASSISTIDA: 28/12/2026
 EXERCÍCIO: XX/0X/2026
 REVISADA: XX/0X/2026
 
 Notas:
 
-
-XX/0X/2026 - Aula 44: Conectando banco de dados SQL no Python.
-
-ASSISTIDA: XX/0X/2026
-EXERCÍCIO: XX/0X/2026
-REVISADA: XX/0X/2026
-
-Notas:
+- Instalando o conector Pthon com MySQL: pip install mysql-connector-python
+- Configurando a conexão de banco de dados.
 
 
 XX/0X/2026 - Aula 45: Captura de informações do formulário.
