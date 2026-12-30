@@ -492,21 +492,24 @@ Notas:
 
 29/12/2026 - Aula 45: Captura de informações do formulário.
 
-ASSISTIDA: 29/12/2026
-EXERCÍCIO: XX/0X/2026
+ASSISTIDA: 29/12/2026 e 30/12/2026
+EXERCÍCIO: 30/12/2026
 REVISADA: XX/0X/2026
 
 Notas:
 
+- Criada a conexão com MySQL;
+- Criadas variáveis para inserção de dados no data 
 
-XX/0X/2026 - Aula 46: Cursor e commit em Python. 
+30/12/2026 - Aula 46: Cursor e commit em Python. 
 
-ASSISTIDA: XX/0X/2026
-EXERCÍCIO: XX/0X/2026
+ASSISTIDA: 30/12/2026
+EXERCÍCIO: 30/12/2026
 REVISADA: XX/0X/2026
 
 Notas:
 
+-  configurando a conexão com database products.
 
 XX/0X/2026 - Aula 47: Finalizando a inserção de dados. 
 

@@ -6,7 +6,7 @@ connector = mysql.connector.connect(
     host = '127.0.0.1',
     port = 3307,
     user = 'DevRoger',
-    password = 'xxxxx',
+    password = '263836=>Sons',
     database = 'record_products',
     use_pure = True
 )
