@@ -490,9 +490,9 @@ Notas:
 - Configurando a conexão de banco de dados.
 
 
-XX/0X/2026 - Aula 45: Captura de informações do formulário.
+29/12/2026 - Aula 45: Captura de informações do formulário.
 
-ASSISTIDA: XX/0X/2026
+ASSISTIDA: 29/12/2026
 EXERCÍCIO: XX/0X/2026
 REVISADA: XX/0X/2026
 
